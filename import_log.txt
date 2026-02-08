@@ -1,0 +1,13 @@
+Starting import...
+Database connection successful.
+Importing products...
+Import completed.
+Total products in database: 248
+
+Distribution per Category:
+Electronics         : 41
+Cosmetics           : 42
+Sports              : 42
+Food & Snacks       : 53
+Health & Medicine   : 34
+Vegetables          : 36
