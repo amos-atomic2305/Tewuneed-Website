@@ -1,0 +1,458 @@
+/**
+ * Premium Amazon-Inspired Design CSS
+ * Blue/Yellow Gradient Color Scheme
+ * TeWuNeed E-Commerce
+ */
+
+/* ============================================
+   CSS VARIABLES - PREMIUM COLOR PALETTE
+   ============================================ */
+:root {
+    /* Premium Blue Gradient Palette */
+    --primary-gradient: linear-gradient(135deg, #1a237e 0%, #283593 50%, #3949ab 100%);
+    --primary-blue: #1a237e;
+    --primary-blue-light: #3949ab;
+    --primary-blue-dark: #0d1333;
+
+    /* Vibrant Yellow/Gold Accents */
+    --accent-gradient: linear-gradient(135deg, #FFD54F 0%, #FFB300 50%, #FF8F00 100%);
+    --accent-yellow: #FFB300;
+    --accent-yellow-light: #FFD54F;
+    --accent-yellow-dark: #FF8F00;
+
+    /* Background Colors */
+    --bg-light: #f8fafc;
+    --bg-white: #FFFFFF;
+    --bg-hover: #F1F5F9;
+    --bg-gradient: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+
+    /* Text Colors */
+    --text-dark: #1a1a2e;
+    --text-gray: #64748b;
+    --text-light: #94a3b8;
+
+    /* Border Colors */
+    --border-color: #e2e8f0;
+    --border-light: #f1f5f9;
+
+    /* Status Colors */
+    --success: #10b981;
+    --danger: #ef4444;
+    --warning: #f59e0b;
+
+    /* Premium Effects */
+    --shadow-sm: 0 2px 8px rgba(26, 35, 126, 0.06);
+    --shadow-md: 0 4px 20px rgba(26, 35, 126, 0.1);
+    --shadow-lg: 0 8px 40px rgba(26, 35, 126, 0.15);
+    --shadow-glow: 0 0 30px rgba(255, 179, 0, 0.25);
+}
+
+/* ============================================
+   GLOBAL TYPOGRAPHY - PREMIUM STYLE
+   ============================================ */
+* {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    color: var(--text-dark);
+    background: var(--bg-light);
+}
+
+/* ============================================
+   PREMIUM BUTTONS
+   ============================================ */
+.amazon-btn-primary,
+.btn-primary-premium {
+    background: var(--accent-gradient);
+    border: none;
+    border-radius: 12px;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--primary-blue-dark);
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-shadow: 0 4px 15px rgba(255, 179, 0, 0.3);
+}
+
+.amazon-btn-primary:hover,
+.btn-primary-premium:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(255, 179, 0, 0.4);
+    filter: brightness(1.05);
+    color: var(--primary-blue-dark);
+}
+
+.amazon-btn-secondary,
+.btn-secondary-premium {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-dark);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(4px);
+}
+
+.amazon-btn-secondary:hover,
+.btn-secondary-premium:hover {
+    background: var(--bg-white);
+    border-color: var(--primary-blue-light);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+/* ============================================
+   PREMIUM PRODUCT CARDS
+   ============================================ */
+.amazon-product-card,
+.product-card-premium {
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid var(--border-light);
+    border-radius: 16px;
+    padding: 20px;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+}
+
+.amazon-product-card::before,
+.product-card-premium::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--accent-gradient);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.amazon-product-card:hover,
+.product-card-premium:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+    border-color: rgba(26, 35, 126, 0.1);
+}
+
+.amazon-product-card:hover::before,
+.product-card-premium:hover::before {
+    opacity: 1;
+}
+
+.amazon-product-image,
+.product-image-premium {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    background: var(--bg-light);
+    padding: 10px;
+    transition: transform 0.4s ease;
+}
+
+.amazon-product-card:hover .amazon-product-image,
+.product-card-premium:hover .product-image-premium {
+    transform: scale(1.05);
+}
+
+.amazon-product-title,
+.product-title-premium {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-dark);
+    text-decoration: none;
+    margin-bottom: 10px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    line-clamp: 2;
+    overflow: hidden;
+    line-height: 1.4;
+    transition: color 0.2s ease;
+}
+
+.amazon-product-title:hover,
+.product-title-premium:hover {
+    color: var(--primary-blue);
+}
+
+.amazon-product-rating,
+.product-rating-premium {
+    font-size: 14px;
+    color: #FFA41C;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.amazon-product-price,
+.product-price-premium {
+    font-size: 24px;
+    color: var(--text-dark);
+    font-weight: 700;
+    margin-bottom: 6px;
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.amazon-product-price-symbol,
+.product-price-symbol {
+    font-size: 14px;
+    vertical-align: super;
+}
+
+.amazon-product-old-price,
+.product-old-price {
+    font-size: 14px;
+    color: var(--text-light);
+    text-decoration: line-through;
+    margin-left: 8px;
+}
+
+/* Discount Badge */
+.discount-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 20px;
+    z-index: 10;
+    box-shadow: 0 2px 8px rgba(239, 68, 68, 0.3);
+}
+
+/* Wishlist Button */
+.wishlist-btn-premium {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.95);
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 10;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.wishlist-btn-premium:hover {
+    background: #fff;
+    transform: scale(1.15);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.wishlist-btn-premium i {
+    color: #ef4444;
+    font-size: 18px;
+}
+
+/* ============================================
+   PREMIUM SECTION LAYOUTS
+   ============================================ */
+.amazon-section,
+.section-premium {
+    background: var(--bg-white);
+    padding: 40px;
+    margin-bottom: 30px;
+    border-radius: 24px;
+    box-shadow: var(--shadow-sm);
+    position: relative;
+    overflow: hidden;
+}
+
+.amazon-section::before,
+.section-premium::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--primary-gradient);
+    opacity: 0.15;
+}
+
+.amazon-section-title,
+.section-title-premium {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 24px;
+    line-height: 1.3;
+    position: relative;
+    display: inline-block;
+}
+
+.amazon-section-title::after,
+.section-title-premium::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background: var(--accent-gradient);
+    border-radius: 4px;
+}
+
+/* ============================================
+   PREMIUM CONTAINER
+   ============================================ */
+.amazon-container,
+.container-premium {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ============================================
+   PREMIUM HERO SECTION
+   ============================================ */
+.hero-premium {
+    background: var(--primary-gradient);
+    border-radius: 24px;
+    padding: 60px;
+    margin: 30px 0;
+    position: relative;
+    overflow: hidden;
+    color: white;
+}
+
+.hero-premium::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 60%;
+    height: 200%;
+    background: radial-gradient(ellipse, rgba(255, 179, 0, 0.15) 0%, transparent 60%);
+    pointer-events: none;
+}
+
+.hero-premium h1 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-premium p {
+    font-size: 18px;
+    opacity: 0.9;
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+/* ============================================
+   PREMIUM CATEGORIES
+   ============================================ */
+.category-card-premium {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    padding: 24px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid var(--border-light);
+    cursor: pointer;
+}
+
+.category-card-premium:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--primary-blue-light);
+}
+
+.category-card-premium img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 16px;
+}
+
+.category-card-premium h5 {
+    font-weight: 600;
+    color: var(--text-dark);
+    margin: 0;
+}
+
+/* ============================================
+   PREMIUM FORM ELEMENTS
+   ============================================ */
+.input-premium {
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    background: var(--bg-white);
+}
+
+.input-premium:focus {
+    outline: none;
+    border-color: var(--accent-yellow);
+    box-shadow: 0 0 0 4px rgba(255, 179, 0, 0.15);
+}
+
+.input-premium::placeholder {
+    color: var(--text-light);
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+@media (max-width: 768px) {
+
+    .amazon-section,
+    .section-premium {
+        padding: 24px;
+        border-radius: 16px;
+    }
+
+    .amazon-section-title,
+    .section-title-premium {
+        font-size: 22px;
+    }
+
+    .amazon-product-card,
+    .product-card-premium {
+        padding: 16px;
+        border-radius: 12px;
+    }
+
+    .hero-premium {
+        padding: 40px 24px;
+        border-radius: 16px;
+    }
+
+    .hero-premium h1 {
+        font-size: 32px;
+    }
+}

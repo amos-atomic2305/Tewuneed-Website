@@ -1,0 +1,201 @@
+/* button-styles.css - Consistent Button Styles for Tewuneed Website */
+
+/* Primary Buttons - Add to Cart, Buy Now */
+.btn-primary-tewu {
+    display: inline-block;
+    background-color: #4285f4;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-primary-tewu:hover {
+    background-color: #3367d6;
+    color: white;
+    text-decoration: none;
+}
+
+/* Secondary Buttons - Detail, View More */
+.btn-secondary-tewu {
+    display: inline-block;
+    background-color: transparent;
+    color: #4285f4;
+    border: 1px solid #4285f4;
+    border-radius: 4px;
+    padding: 7px 15px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-secondary-tewu:hover {
+    background-color: rgba(66, 133, 244, 0.1);
+    color: #3367d6;
+    border-color: #3367d6;
+    text-decoration: none;
+}
+
+/* Button Container - For spacing when buttons are side by side */
+.btn-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* Product Card Buttons */
+.product-card .btn-container {
+    margin-top: 15px;
+    justify-content: space-between;
+}
+
+/* Icon Buttons */
+.btn-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-icon i {
+    margin-right: 6px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+    .btn-primary-tewu, .btn-secondary-tewu {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+    
+    .product-card .btn-container {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .product-card .btn-primary-tewu,
+    .product-card .btn-secondary-tewu {
+        width: 100%;
+    }
+}
+
+/* Quick Add Button (for category pages) */
+.quick-add {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background-color: #4285f4;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    opacity: 0;
+    transform: scale(0.8);
+}
+
+.product-card:hover .quick-add {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.quick-add:hover {
+    background-color: #3367d6;
+}
+
+/* Quantity Control Buttons */
+.quantity-control {
+    display: flex;
+    align-items: center;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+    width: fit-content;
+}
+
+.quantity-btn {
+    background: #f5f5f5;
+    border: none;
+    color: #555;
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+}
+
+.quantity-btn:hover {
+    background: #e0e0e0;
+}
+
+.quantity-input {
+    width: 40px;
+    text-align: center;
+    border: none;
+    border-left: 1px solid #e0e0e0;
+    border-right: 1px solid #e0e0e0;
+    height: 30px;
+    padding: 0;
+}
+
+/* "Add to Cart" button with icon */
+.btn-add-to-cart {
+    display: inline-flex;
+    align-items: center;
+    background-color: #4285f4;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-add-to-cart i {
+    margin-right: 8px;
+}
+
+.btn-add-to-cart:hover {
+    background-color: #3367d6;
+}
+
+/* "Detail" button with icon */
+.btn-detail {
+    display: inline-flex;
+    align-items: center;
+    background-color: transparent;
+    color: #4285f4;
+    border: 1px solid #4285f4;
+    border-radius: 4px;
+    padding: 7px 15px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-detail i {
+    margin-right: 8px;
+}
+
+.btn-detail:hover {
+    background-color: rgba(66, 133, 244, 0.1);
+}
